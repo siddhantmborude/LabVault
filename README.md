@@ -382,6 +382,33 @@ LabVault incorporates several security and validation mechanisms:
 -   Automated overdue return reminders.
 
 ------------------------------------------------------------------------
+## AI Development Experience – Code0
+
+CodeZero (Code0), developed by Frigga Cloud Labs, was used as an AI-assisted development tool during the examination and review of the LabVault application.
+
+### Code0 Development Activities
+
+| No. | Development Activity | Purpose |
+|---|---|---|
+| 1 | Application Architecture Analysis | Understand the MERN architecture, project structure and API organization. |
+| 2 | Authentication Workflow Analysis | Examine JWT authentication, protected routes and role-based access. |
+| 3 | Equipment Borrowing Workflow | Trace request creation, approval, rejection and equipment availability updates. |
+| 4 | Maintenance Workflow Analysis | Understand maintenance reporting, status updates and equipment restoration. |
+| 5 | Code Quality Review | Examine validation, error handling, security and maintainability. |
+
+### Independent Verification
+
+Code suggestions and explanations were reviewed against the actual LabVault source code. Relevant controllers, routes, models and frontend components were inspected to verify the described implementation.
+
+Any suggested changes were to be reviewed and tested before acceptance.
+
+### Outcome
+
+The Code0 activities were intended to improve understanding of the existing application architecture, trace important workflows and identify potential areas for improvement.
+
+**Note:** Specific Code0 outputs, independently verified findings and final outcomes should be recorded for each activity based on the actual sessions performed.
+
+------------------------------------------------------------------------
 
 ## Author
 
