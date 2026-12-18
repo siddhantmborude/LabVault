@@ -402,12 +402,7 @@ Code suggestions and explanations were reviewed against the actual LabVault sour
 
 Any suggested changes were to be reviewed and tested before acceptance.
 
-### Outcome
-
-The Code0 activities were intended to improve understanding of the existing application architecture, trace important workflows and identify potential areas for improvement.
-
-**Note:** Specific Code0 outputs, independently verified findings and final outcomes should be recorded for each activity based on the actual sessions performed.
-
+![proof](screenshots/code0documentation.txt)
 ------------------------------------------------------------------------
 
 ## Author
